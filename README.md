@@ -9,7 +9,7 @@ Project ini mengklasifikasikan sentimen 1.000 ulasan aplikasi Grab di Google Pla
 
 - File: `ulasan_com_grabtaxi_passenger.csv`, 100.000 ulasan aplikasi Grab untuk penumpang (`com.grabtaxi.passenger`) sampai 31 Desember 2025.
 - Kolom: Nama User, Ulasan, Rating, Tanggal, Likes, Versi App.
-- Sumber: [isi tautan Kaggle atau sumber pengambilan data].
+- Sumber: https://www.kaggle.com/datasets/pandaa12/grab-app-reviews-indonesia-google-play-store.
 - Setelah 45.018 ulasan duplikat dihapus, tersisa 54.982 ulasan unik. Notebook mengambil 1.000 ulasan dari data unik itu secara acak terstratifikasi berdasarkan rating (`random_state=42`).
 - Label sentimen diturunkan dari rating: bintang 1 dan 2 negatif, bintang 3 netral, bintang 4 dan 5 positif. Tidak ada anotasi manual.
 
